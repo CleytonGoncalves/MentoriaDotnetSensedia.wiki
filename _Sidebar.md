@@ -1,7 +1,7 @@
-##### ASP.NET Core
+# ASP.NET Core
 - #1: Configurações padrão Program.cs
 - #2: TBA
 
-##### C#
+# C#
 - #1: Delegates
 - #2: TBA
